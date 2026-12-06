@@ -4,3 +4,9 @@
 venv/
 .env
 *.log
+
+# Temporary generated files
+Generated_Output/
+__pycache__/
+Output/*.txt
+Output/extracted_bom*.json
