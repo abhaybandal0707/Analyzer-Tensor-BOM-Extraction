@@ -1,0 +1,443 @@
+{
+  "file": "drawing-set-5-scanned.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "boms": []
+    },
+    {
+      "page": 2,
+      "boms": [
+        {
+          "assembly": "HCF-01",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-01-01",
+              "description": "CYLINDER MOUNT 140x75x75",
+              "material": "MS",
+              "quantity": 2,
+              "extra": {
+                "remarks": "BLACKODISE"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-01-02",
+              "description": "SPACER Ø80xØ72x10",
+              "material": "EN8",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "HCF-01-03",
+              "description": "KEY PLATE 370x350x16",
+              "material": "MS",
+              "quantity": 1,
+              "extra": {
+                "remarks": "BLACKODISE"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": "HCF-01-04",
+              "description": "BASE PLATE 300x150x20",
+              "material": "MS",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": null,
+              "description": "SOCKET HEAD CAP SCREW M12x40 ISO 4762",
+              "material": "12.9",
+              "quantity": 16,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "6",
+              "part_number": null,
+              "description": "CIRCLIP EXTERNAL 36x1.5 DIN 471",
+              "material": "SPRING STEEL",
+              "quantity": 4,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "7",
+              "part_number": null,
+              "description": "O-RING 63x3.5 ISO 3601",
+              "material": "NBR 70",
+              "quantity": 2,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "8",
+              "part_number": null,
+              "description": "DOWEL PIN 10x30 ISO 8734",
+              "material": "STEEL HRD",
+              "quantity": 2,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "boms": []
+    },
+    {
+      "page": 4,
+      "boms": [
+        {
+          "assembly": "HCF-02",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-02-01",
+              "description": "BASE PLATE 430x250x10",
+              "material": "MS",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-02-02",
+              "description": "LOCATOR PIN Ø16x330",
+              "material": "OHNS HRD",
+              "quantity": 4,
+              "extra": {
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "HCF-02-03",
+              "description": "REST PAD Ø60x170",
+              "material": "OHNS HRD",
+              "quantity": 2,
+              "extra": {
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": "HCF-02-04",
+              "description": "SUPPORT BLOCK 200x135x110",
+              "material": "MS",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "HCF-02-05",
+              "description": "STOPPER 145x155x105",
+              "material": "EN8",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "6",
+              "part_number": "HCF-02-06",
+              "description": "HEIGHT BLOCK 65x65x55",
+              "material": "MS",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": "7",
+              "part_number": null,
+              "description": "HEX HEAD BOLT M12x30 ISO 4017",
+              "material": "8.8",
+              "quantity": 8,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "8",
+              "part_number": null,
+              "description": "SOCKET HEAD CAP SCREW M8x25 ISO 4762",
+              "material": "12.9",
+              "quantity": 8,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "9",
+              "part_number": null,
+              "description": "DOWEL PIN 10x20 ISO 8734",
+              "material": "STEEL HRD",
+              "quantity": 4,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "10",
+              "part_number": null,
+              "description": "HEX NUT M8 ISO 4032",
+              "material": null,
+              "quantity": 16,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "11",
+              "part_number": null,
+              "description": "PLAIN WASHER M12 ISO 7089",
+              "material": "200HV",
+              "quantity": 4,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "12",
+              "part_number": null,
+              "description": "SPRING WASHER B8 DIN 127",
+              "material": "SPRING STEEL",
+              "quantity": 16,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "boms": []
+    },
+    {
+      "page": 6,
+      "boms": [
+        {
+          "assembly": "HCF-03",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-03-01",
+              "description": "PIVOT PIN Ø40x210",
+              "material": "EN31 HRD",
+              "quantity": 1,
+              "extra": {
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-03-02",
+              "description": "SPACER Ø120xØ110x8",
+              "material": "EN24",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "3",
+              "part_number": "HCF-03-03",
+              "description": "BASE PLATE 460x230x12",
+              "material": "MS",
+              "quantity": 4,
+              "extra": {
+                "remarks": "BLACKODISE"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": null,
+              "description": "PLAIN WASHER M8 ISO 7089",
+              "material": "200HV",
+              "quantity": 16,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "5",
+              "part_number": null,
+              "description": "CIRCLIP EXTERNAL 25x1.2 DIN 471",
+              "material": "SPRING STEEL",
+              "quantity": 4,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "boms": []
+    },
+    {
+      "page": 8,
+      "boms": [
+        {
+          "assembly": "HCF-04",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-04-01",
+              "description": "LOCATOR PIN Ø20x60",
+              "material": "OHNS HRD",
+              "quantity": 2,
+              "extra": {
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-04-02",
+              "description": "LOCATOR BUSH Ø72xØ62x15",
+              "material": "OHNS HRD",
+              "quantity": 1,
+              "extra": {
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": null,
+              "description": "SOCKET HEAD CAP SCREW M12x25 ISO 4762",
+              "material": "12.9",
+              "quantity": 4,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": null,
+              "description": "DOWEL PIN 6x20 ISO 8734",
+              "material": "STEEL HRD",
+              "quantity": 4,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "boms": []
+    },
+    {
+      "page": 10,
+      "boms": [
+        {
+          "assembly": "HCF-05",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "HCF-05-01",
+              "description": "MANIFOLD BLOCK 130x150x60",
+              "material": "AL 6061",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "part_number": "HCF-05-02",
+              "description": "SUPPORT BLOCK 120x90x40",
+              "material": "MS",
+              "quantity": 1,
+              "extra": {
+                "remarks": "GRIND"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "HCF-05-03",
+              "description": "BASE PLATE 140x60x6",
+              "material": "MS",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "4",
+              "part_number": "HCF-05-04",
+              "description": "CLAMP ARM 470x260x20",
+              "material": "EN24",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": "5",
+              "part_number": "HCF-05-05",
+              "description": "PIVOT PIN Ø12x225",
+              "material": "OHNS HRD",
+              "quantity": 1,
+              "extra": {
+                "remarks": "HRD 58-60 HRC"
+              }
+            },
+            {
+              "item": "6",
+              "part_number": null,
+              "description": "PLAIN WASHER M16 ISO 7089",
+              "material": "200HV",
+              "quantity": 8,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "7",
+              "part_number": null,
+              "description": "SOCKET HEAD CAP SCREW M16x50 ISO 4762",
+              "material": "12.9",
+              "quantity": 8,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "8",
+              "part_number": null,
+              "description": "O-RING 40x3.5 ISO 3601",
+              "material": "NBR 70",
+              "quantity": 2,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            },
+            {
+              "item": "9",
+              "part_number": null,
+              "description": "DOWEL PIN 6x30 ISO 8734",
+              "material": "STEEL HRD",
+              "quantity": 4,
+              "extra": {
+                "remarks": "BOUGHT OUT"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "boms": []
+    },
+    {
+      "page": 12,
+      "boms": []
+    }
+  ]
+}

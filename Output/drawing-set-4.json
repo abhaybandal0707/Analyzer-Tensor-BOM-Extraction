@@ -1,0 +1,653 @@
+{
+  "file": "drawing-set-4.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "boms": [
+        {
+          "assembly": "MB-000-01",
+          "rows": [
+            {
+              "item": null,
+              "part_number": "motor base 1 MB-100",
+              "description": "motor base 1 MB-100",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "belt guard 1 MB-200",
+              "description": "belt guard 1 MB-200",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "tensioner 1 MB-300",
+              "description": "tensioner 1 MB-300",
+              "material": null,
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "pulley set 1",
+              "description": "pulley set 1",
+              "material": null,
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "MB-400",
+              "description": "MB-400",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "jacking bolt set 1 MB-500",
+              "description": "jacking bolt set 1 MB-500",
+              "material": null,
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "anti-vibration mount set 1 MB-600",
+              "description": "anti-vibration mount set 1 MB-600",
+              "material": null,
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "spacer ø35xø15x8 4 MB-000-01",
+              "description": "spacer ø35xø15x8 4 MB-000-01",
+              "material": "en8",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "cable tray bracket 460x100x10 2 MB-000-02",
+              "description": "cable tray bracket 460x100x10 2 MB-000-02",
+              "material": "ms",
+              "quantity": 1,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "MB-000-03 base channel rhs 80x40x4 x 300 2",
+              "description": "MB-000-03 base channel rhs 80x40x4 x 300 2",
+              "material": "\"",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "MB-000-04 stiffener 200x80x16 1",
+              "description": "MB-000-04 stiffener 200x80x16 1",
+              "material": "\"",
+              "quantity": 16,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "MB-000-05 motor base plate 340x270x10 1 MB-000-06",
+              "description": "MB-000-05 motor base plate 340x270x10 1 MB-000-06",
+              "material": "\"",
+              "quantity": 16,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "boms": [
+        {
+          "assembly": "MB-100-01",
+          "rows": [
+            {
+              "item": null,
+              "part_number": "925",
+              "description": "Slide rail isa 50x50x6 x",
+              "material": "; :",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "210x100x100",
+              "description": "adjusting screw block",
+              "material": "is2062 3 e",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "x 1200",
+              "description": "base channel rhs 80x40x4",
+              "material": "2 ; 4 ;",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "M10x60 ;",
+              "description": "socket head cap screw",
+              "material": "10 c=] © . MB-100",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "2",
+              "description": "1",
+              "material": ". ; ;",
+              "quantity": null,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "boms": []
+    },
+    {
+      "page": 4,
+      "boms": []
+    },
+    {
+      "page": 5,
+      "boms": []
+    },
+    {
+      "page": 6,
+      "boms": [
+        {
+          "assembly": "MB-300-01",
+          "rows": [
+            {
+              "item": null,
+              "part_number": "block 120x60x115",
+              "description": "screw",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "240x180x8",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "@60x195",
+              "description": "adjusting screw",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "M8x60",
+              "description": "hex head bolt",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "KESTREL",
+              "description": null,
+              "material": "MACHINE WORKS",
+              "quantity": 14,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "FICTIONAL COMPANY",
+              "description": null,
+              "material": "TRAINING DRAWINGS",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "MB 300",
+              "description": null,
+              "material": null,
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "7",
+              "description": null,
+              "material": "8",
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "boms": []
+    },
+    {
+      "page": 8,
+      "boms": []
+    },
+    {
+      "page": 9,
+      "boms": [
+        {
+          "assembly": "MB-400-01",
+          "rows": [
+            {
+              "item": null,
+              "part_number": "; A",
+              "description": "MB-400-01",
+              "material": "ci fg260 1 ‘",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": ".",
+              "description": "taper bush 2012 x 25",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "b",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "WWMM",
+              "description": ":",
+              "material": ".",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": ":",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": ".",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "notes",
+              "description": null,
+              "material": "an Cee ree",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "‘",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "2. tolerances +/-0.5 unless stated.",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "4. guard mesh max opening 12 mm.",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "|",
+              "description": null,
+              "material": "©",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "1 2 3",
+              "description": null,
+              "material": "5 6",
+              "quantity": 4,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "boms": []
+    },
+    {
+      "page": 11,
+      "boms": [
+        {
+          "assembly": "MB-500-01",
+          "rows": [
+            {
+              "item": null,
+              "part_number": "195x145x30",
+              "description": "jacking bolt block",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "@16x60",
+              "description": "adjusting screw",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "180x170x8",
+              "description": "plate",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "M12x25",
+              "description": "hex head bolt",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "KESTREL",
+              "description": null,
+              "material": "MACHINE WORKS",
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "FICTIONAL COMPANY",
+              "description": null,
+              "material": "TRAINING DRAWINGS",
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "MB 500",
+              "description": null,
+              "material": null,
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "7",
+              "description": null,
+              "material": "8",
+              "quantity": 1,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "boms": []
+    },
+    {
+      "page": 13,
+      "boms": [
+        {
+          "assembly": "MB-600-01",
+          "rows": [
+            {
+              "item": null,
+              "part_number": "| 1",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "7 7 -— -—",
+              "description": "spacer",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "1",
+              "description": "MB-600-01",
+              "material": "entg",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "\\ |",
+              "description": "anti-vibration pa pad 290x230x25",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "60sh 2",
+              "description": null,
+              "material": "neoprene",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "\\ | / NNN",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "/ N",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "\\",
+              "description": "hex head bolt M10x40",
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "3",
+              "description": null,
+              "material": "8.8",
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "\\",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "\\\\ | 7",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "4",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "\\N I 7",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "N 7",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "NL | LZ",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "O \\ ©",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "e",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "ak a 14 aug 26 KESTREL MACHINE WORKS",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "checked FICTIONAL COMPANY TRAINING DRAWINGS",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "sn 14 aug 26",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "material",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "drawing no. rev sheet",
+              "description": "tolerances +/-0.5 unless stated.",
+              "material": null,
+              "quantity": 2,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "mass",
+              "description": null,
+              "material": null,
+              "quantity": null,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "scale size",
+              "description": "mesh max opening 12 mm.",
+              "material": null,
+              "quantity": 4,
+              "extra": {}
+            },
+            {
+              "item": null,
+              "part_number": "3 4 5 6 7 8",
+              "description": "1",
+              "material": "2",
+              "quantity": null,
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
