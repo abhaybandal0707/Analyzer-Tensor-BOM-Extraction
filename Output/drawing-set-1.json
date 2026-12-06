@@ -181,7 +181,7 @@
               "item": "21",
               "part_number": "ISO 4032 M12",
               "description": "HEX NUT",
-              "material": "B",
+              "material": "8",
               "quantity": 8,
               "extra": {
                 "remarks": "PURCHASED"
@@ -453,7 +453,7 @@
               "item": "4",
               "part_number": "KMW-220-004",
               "description": "BASE PLATE 170x90x20",
-              "material": "S275JR",
+              "material": "IS 2062 E250",
               "quantity": 1,
               "extra": {
                 "remarks": "BURN TO SIZE"
@@ -726,7 +726,7 @@
               "part_number": "KMW-250-001",
               "description": "GUARD PANEL 600x450x2",
               "material": "SS304",
-              "quantity": 2,
+              "quantity": 1,
               "extra": {
                 "remarks": "BURN TO SIZE"
               }
@@ -746,7 +746,7 @@
               "part_number": "KMW-250-003",
               "description": "STIFFENER 100x70x6",
               "material": "S275JR",
-              "quantity": 2,
+              "quantity": 1,
               "extra": {}
             },
             {
@@ -762,7 +762,7 @@
               "part_number": "KMW-250-005",
               "description": "WEAR STRIP 240x120x10",
               "material": "POM-C",
-              "quantity": 2,
+              "quantity": 1,
               "extra": {}
             },
             {
@@ -797,8 +797,8 @@
               "item": "9",
               "part_number": "ISO 4032 M8",
               "description": "HEX NUT",
-              "material": "B",
-              "quantity": 8,
+              "material": "8",
+              "quantity": 16,
               "extra": {
                 "remarks": "PURCHASED"
               }
