@@ -187,7 +187,7 @@
               "item": "10",
               "part_number": null,
               "description": "HEX NUT M8 ISO 4032",
-              "material": null,
+              "material": "8",
               "quantity": 16,
               "extra": {
                 "remarks": "BOUGHT OUT"

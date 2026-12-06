@@ -16,21 +16,6 @@
           "assembly": "GJS-400-15",
           "rows": [
             {
-              "item": null,
-              "part_number": "KESTREL MACHINE WORKS Fictional company - training drawings Drawn Hoffmann 03.06.2026",
-              "description": "KESTREL MACHINE WORKS Fictional company - training drawings Drawn Hoffmann 03.06.2026",
-              "material": "KESTREL MACHINE WORKS Fictional company - training drawings Drawn Hoffmann 03.06.2026",
-              "quantity": null,
-              "extra": {
-                "weight_kg": "KESTREL MACHINE WORKS Fictional company - training drawings Drawn Hoffmann 03.06.2026"
-              }
-            }
-          ]
-        },
-        {
-          "assembly": "GJS-400-15",
-          "rows": [
-            {
               "item": "10",
               "part_number": "4100-2000",
               "description": "Frame, welded",
@@ -480,7 +465,90 @@
     },
     {
       "page": 5,
-      "boms": []
+      "boms": [
+        {
+          "assembly": "Idler roll assembly",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "41-40709",
+              "description": "Roll tube Ø120xØ105x30",
+              "material": "S235JR",
+              "quantity": 2,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "24,53"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "41-55289",
+              "description": "Roll shaft Ø40x265",
+              "material": "42CrMo4",
+              "quantity": 1,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "25,54"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "41-82221",
+              "description": "Labyrinth seal ring Ø40xØ30x40",
+              "material": "PE-UHMW",
+              "quantity": 1,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "11,76"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": "41-43529",
+              "description": "End cap Ø40xØ30x25",
+              "material": "PA 6",
+              "quantity": 4,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "3,39"
+              }
+            },
+            {
+              "item": "5",
+              "part_number": "90-26999",
+              "description": "Deep groove ball bearing 6208-2RS",
+              "material": null,
+              "quantity": 4,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "0,28"
+              }
+            },
+            {
+              "item": "6",
+              "part_number": "90-40812",
+              "description": "Circlip external DIN 471 35x1.2",
+              "material": "SPRING STEEL",
+              "quantity": 2,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "0,03"
+              }
+            },
+            {
+              "item": "7",
+              "part_number": "90-32340",
+              "description": "O-ring ISO 3601 40x3.5",
+              "material": "NBR 70",
+              "quantity": 4,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "0,14"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "page": 6,
@@ -492,7 +560,123 @@
     },
     {
       "page": 8,
-      "boms": []
+      "boms": [
+        {
+          "assembly": "Frame, welded",
+          "rows": [
+            {
+              "item": "10",
+              "part_number": "90-41294",
+              "description": "Plain washer ISO 7089 M16",
+              "material": "200HV",
+              "quantity": 8,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "0,22"
+              }
+            },
+            {
+              "item": "9",
+              "part_number": "90-32290",
+              "description": "Hex nut ISO 4032 M16",
+              "material": "8",
+              "quantity": 8,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "0,15"
+              }
+            },
+            {
+              "item": "8",
+              "part_number": "90-23068",
+              "description": "Hex head bolt ISO 4017 M8x40",
+              "material": "8.8",
+              "quantity": 16,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "0,33"
+              }
+            },
+            {
+              "item": "7",
+              "part_number": "41-38814",
+              "description": "Gusset 240x90x16",
+              "material": "S355J2+N",
+              "quantity": 2,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "17,55"
+              }
+            },
+            {
+              "item": "6",
+              "part_number": "41-76434",
+              "description": "Clamp plate 460x270x6",
+              "material": "S355J2+N",
+              "quantity": 4,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "13,69"
+              }
+            },
+            {
+              "item": "5",
+              "part_number": "41-47862",
+              "description": "Cross beam ISMC 100",
+              "material": "S235JR",
+              "quantity": 0.8,
+              "extra": {
+                "unit": "m",
+                "weight_kg": "17,98"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": "41-67429",
+              "description": "Foot plate 140x70x25",
+              "material": "S355J2+N",
+              "quantity": 2,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "14,91"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "41-19851",
+              "description": "Centre roll bracket 480x300x25",
+              "material": "S235JR",
+              "quantity": 1,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "9,54"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "41-66115",
+              "description": "Wing roll bracket 150x130x25",
+              "material": "S235JR",
+              "quantity": 1,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "11,15"
+              }
+            },
+            {
+              "item": "1",
+              "part_number": "41-63764",
+              "description": "Base frame, welded",
+              "material": "S235JR",
+              "quantity": 2,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "31,20"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "page": 9,
@@ -512,7 +696,68 @@
     },
     {
       "page": 13,
-      "boms": []
+      "boms": [
+        {
+          "assembly": "Guide roller assembly",
+          "rows": [
+            {
+              "item": "1",
+              "part_number": "41-27414",
+              "description": "Guide roller Ø120xØ110x60",
+              "material": "PE-UHMW",
+              "quantity": 1,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "27,28"
+              }
+            },
+            {
+              "item": "2",
+              "part_number": "41-19846",
+              "description": "Guide roller bracket 510x210x8",
+              "material": "S235JR",
+              "quantity": 2,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "33,61"
+              }
+            },
+            {
+              "item": "3",
+              "part_number": "41-79898",
+              "description": "Stub shaft Ø20x265",
+              "material": "C45E",
+              "quantity": 4,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "6,49"
+              }
+            },
+            {
+              "item": "4",
+              "part_number": "90-12828",
+              "description": "Hex nut ISO 4032 M10",
+              "material": "8",
+              "quantity": 4,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "0,15"
+              }
+            },
+            {
+              "item": "5",
+              "part_number": "90-60204",
+              "description": "Deep groove ball bearing 6206-2RS",
+              "material": null,
+              "quantity": 2,
+              "extra": {
+                "unit": "pcs",
+                "weight_kg": "0,05"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "page": 14,
